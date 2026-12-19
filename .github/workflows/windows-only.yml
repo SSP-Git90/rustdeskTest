@@ -15,7 +15,7 @@ env:
 jobs:
   build-windows-x64:
     runs-on: windows-2022
-   steps:
+    steps:
       - name: Export GitHub Actions cache environment variables
         uses: actions/github-script@v6
         with:
