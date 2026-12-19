@@ -88,4 +88,4 @@ jobs:
         uses: actions/upload-artifact@master
         with:
           name: rustdesk-unsigned-windows-x86_64
-          path: rustdesk
+          path: rustdesk "проверка
