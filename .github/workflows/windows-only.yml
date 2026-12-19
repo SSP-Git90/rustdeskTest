@@ -12,6 +12,7 @@ env:
   VCPKG_COMMIT_ID: "b2cb0da531c2f1f740045bfe7c4dac59f0b2b69c"
   VERSION: "1.3.7"
   UPLOAD_ARTIFACT: "true"
+
 jobs:
   build-windows-x64:
     runs-on: windows-2022
