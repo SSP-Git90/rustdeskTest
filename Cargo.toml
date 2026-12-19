@@ -48,7 +48,7 @@ screencapturekit = ["cpal/screencapturekit"]
 async-trait = "0.1"
 whoami = "1.5.0"
 scrap = { path = "libs/scrap", features = ["wayland"] }
-hbb_common = { path = "libs/hbb_common" }
+hbb_common = { git = "[https://github.com/SSP-Git90/hbb_common.git](https://github.com/SSP-Git90/hbb_common.git)", rev = "c8b8869" }
 serde_derive = "1.0"
 serde = "1.0"
 serde_json = "1.0"
