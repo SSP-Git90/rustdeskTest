@@ -1,5 +1,4 @@
 name: Build RustDesk Windows Only
-
 on:
   workflow_dispatch:
 env:
